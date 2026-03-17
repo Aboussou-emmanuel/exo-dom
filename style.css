@@ -1,0 +1,38 @@
+/* Style général de la page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Conteneur centré */
+.container {
+    text-align: center;
+    margin-top: 100px;
+}
+
+/* Boîte de couleur */
+#color-box {
+    width: 200px;
+    height: 200px;
+    background-color: blue;
+    /* couleur par défaut */
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* Bouton stylé */
+#change-color-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    transition: 0.3s;
+}
+
+/* Effet au survol */
+#change-color-btn:hover {
+    background-color: #333;
+}
